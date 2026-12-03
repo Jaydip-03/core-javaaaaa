@@ -23,7 +23,8 @@ public class TringleType {
             System.out.println("Isosceles Triangle");
         }
         else {
-            
+
+
         }
     }
 }
